@@ -1,0 +1,452 @@
+/* 
+*****************************************************************************************************
+==============================front-end mentor challenge 20==========================================
+*****************************************************************************************************
+==============================solved by:Ahmed Al-3rpy================================================
+*****************************************************************************************************
+==============================started on:13june 2026=================================================
+*****************************************************************************************************
+==============================G-mail: ahmedalarapy2002@gmail.com=====================================
+*****************************************************************************************************
+*/
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+***** 		                   التنسيق العام الذي سشمل جميع العناصر                                    *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****      		           جدول المتغيرات والمكتبة العامة للمشروع                                      *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+:root{
+--Green-500: hsl(171, 66%, 44%);
+--Blue-100: hsl(233, 100%, 69%);
+--Gray-700: hsl(210, 10%, 33%);
+--Gray-500: hsl(201, 11%, 66%);
+--font-family: 'Bai Jamjuree' , sans-serif;
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****            تنسيق هيكل الخلفية العامة والطيقة الاولى وهي تنسيق المحمول اولا         	           *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #eee;
+    flex-wrap: wrap;
+    overflow: auto;
+    width: 100dvw;
+    font-family: var(--font-family);
+    overflow-x: hidden;
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****                          الكارت الاساسي تنسيق المحمول                                              *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+main{
+    width: 100dvw;
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+    /* align-items: center; */
+    justify-content: center;
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****                   	         headerالكارت الخاص ب                                                *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+header{
+    background-image: url(images/bg-header-mobile.png);
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: 100% auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+header>img{
+    margin-inline: auto;
+    margin-block: 3rem;
+    width: 5rem;
+    height: 5rem;
+}
+
+img{
+    width: 100%;
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****                        الكارت الاساسي تنسيق المحمول                                                *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+.body--block{
+    max-width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****                   	      الكارت الخاص بالعنوان                                                 *******
+*****                                                                                                     *******
+=================================================================================================================
+ */
+.top{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+.top p{
+    color: var(--Gray-700);
+}
+.btn--container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    width: 100%;
+}
+ .btn--container button{
+    padding: 1rem;
+    width: 80%;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+}
+.btn--container button:hover{
+    font-weight: 700;
+}
+.btn--container button:first-child{
+    background-color: var(--Green-500);
+    box-shadow: 0px 3px 20px var(--Green-500) ,  0px 4px 0px hsl(171deg 100% 17.79%);
+}
+.btn--container button:last-child{
+    background-color: var(--Blue-100);
+    box-shadow: 0px 5px 20px var(--Blue-100),  0px 4px 0px hsl(233deg 96.9% 53.96%);
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****                   	      الكارت الخاص بintroduction                                             *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+.secondary{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+    padding: 1rem;
+
+ p{
+    color: var(--Gray-700);
+}
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****                   	      الكارت الخاص ب features                                                *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+.feature{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+.feature--text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 3rem;
+    width: 90%;
+     p{
+    color: var(--Gray-700);
+}
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****                                الكارت الخاص بaccess                                                *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+.access{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 3rem;
+    width: 90%;
+     p{
+    color: var(--Gray-700);
+}
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****                   	      الكارت الخاص بsupercharge                                              *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+.supercharge {
+        display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 3rem;
+    width: 90%;
+     p{
+    color: var(--Gray-700);
+}
+}
+.supercharge--items{
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+.supercharge--items img{
+    width: 3rem;
+    height: 3rem;
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****                   	      الكارت الخاص بusers                                                *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+.users{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 2rem;
+
+}
+.users picture , a{
+    display: flex;
+    align-items: center;
+}
+.users img{
+    width: 70%;
+    margin: auto;
+    align-self: center;
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****                   	      الكارت الخاص بdownloud                                                *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+.download{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 3rem;
+    width: 90%;
+     p{
+    color: var(--Gray-700);
+}
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****                     		      التذييل الاجمالي بالروابط                                          *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+footer{
+    background-color: hsl(201deg 3.45% 83.03%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    padding-block: 2rem;
+}
+footer>img{
+    width: 5rem;
+    height: 5rem;
+}
+.links-lest{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    color: var(--Gray-700);
+    font-weight: 700;
+}
+.links-lest a{
+        color: var(--Gray-700);
+text-decoration: none;
+}
+.links-lest li a:hover{
+    color: var(--Green-500);
+}
+.sm--links{
+    display: flex;
+    justify-content: space-between;
+    gap: 3.5rem;
+}
+.sm--links img:hover{
+    filter: invert(51%) sepia(82%) saturate(415%) hue-rotate(125deg) brightness(95%) contrast(91%);
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****                     		      التذييل وهو معطى اساسي                                            *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+    display: flex;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+/* 
+=================================================================================================================
+*****                                                                                                     *******
+*****                              تصميم احواسييب والشاشات الكبرى                                       *******
+*****                                                                                                     *******
+=================================================================================================================
+*/
+@media (min-width:750px){
+    header{
+        
+        background-image: url(images/bg-header-desktop.png);
+    }
+    .body--block{
+        overflow-x: hidden;
+        max-width: 60%;
+        
+    }
+    .top h1{
+        font-size: 3rem;
+    }
+    .top p{
+        font-size: 1.5rem;
+        padding-inline: 1rem;
+        max-width: 70%;
+    }
+    .btn--container{
+        flex-direction: row;
+        padding-block: 2rem;
+    }
+    .btn--container button{
+        max-width: 30%;
+    }
+    .secondary{
+        max-width: 80%;
+        padding: 2rem;
+    }
+    .secondary p{
+        padding: 1rem;
+        max-width: 70%;
+    }
+    .feature{
+        flex-direction: row;
+        gap: 12rem;
+        position: relative;
+        right: 26%;
+
+
+    }
+    .feature picture{
+        img{
+            width: 752px;
+        }
+    }
+    .feature--text>div{
+        text-align: left;
+        width: 25rem;
+    } 
+    .access--text{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-top: 4rem;
+    }
+
+    .access p{
+        padding: 3rem;
+        width: 80%;
+    }
+    .supercharge--items{
+        flex-direction: row;
+    }
+    .users{
+        flex-direction: row;
+        gap: 4rem;
+    }
+    .users img{
+        width: 100%;
+    }
+    .download p{
+        max-width: 60%;
+    }
+    footer{
+        flex-direction: row;
+        gap: 5%;
+    }
+    .links{
+        width: 50%;
+    }
+    footer .links-lest{
+        display: grid;
+        grid-template-rows: repeat(2 , 1fr);
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+}
